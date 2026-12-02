@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="vi" class="is-loading">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf6f0">
+  <title>Minh Quân &amp; Tấn Nam — 15.05.2027</title>
+  <meta name="description" content="Trân trọng kính mời đến chung vui cùng Minh Quân &amp; Tấn Nam. 17h30, Thứ Bảy 15.05.2027 · Thảo Điền Garden Villa, TP. Hồ Chí Minh.">
+
+  <!-- Google Fonts (tự động fallback sang serif/sans-serif hệ thống nếu xem offline hoàn toàn) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-monogram">Q &amp; N</span>
+      <p class="preloader-quote" data-i18n="preloader.quote">Một chút nắng vàng, một ngày thật thương.</p>
+      <span class="preloader-status" data-i18n="preloader.status">Đang mở thiệp mời…</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Trang chủ">
+        <span class="brand-monogram">QN</span>
+        <span class="brand-name">QUÂN &amp; NAM</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính">
+        <a href="#invitation" data-i18n="nav.invitation">Lời mời</a>
+        <a href="#timeline" data-i18n="nav.timeline">Ngày hôm ấy</a>
+        <a href="#gallery" data-i18n="nav.gallery">Khoảnh khắc</a>
+        <a href="#venue" data-i18n="nav.venue">Địa điểm</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#rsvp" class="btn-header-cta" data-i18n="nav.rsvp">Xác nhận tham dự ↗</a>
+        <div class="lang-switch" role="group" aria-label="Chọn ngôn ngữ">
+          <button type="button" class="lang-btn is-active" data-lang="vi">VI</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Mở menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">THE WEDDING OF</p>
+          <h1 class="hero-title">
+            Minh Quân <span class="amp">&amp;</span> Tấn Nam
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Một chiều nắng nhẹ. Một lời hứa đi cùng nhau hết chặng đường dài.
+          </p>
+          <p class="hero-meta" data-i18n="hero.meta">
+            THỨ BẢY · 15 · 05 · 2027 · THẢO ĐIỀN GARDEN VILLA
+          </p>
+          <div class="hero-cta-row">
+            <a href="#invitation" class="btn-primary" data-i18n="hero.cta">Trân trọng kính mời →</a>
+            <a href="#rsvp" class="btn-outline" data-i18n="hero.rsvpBtn">Gửi xác nhận</a>
+          </div>
+          <a href="#invitation" class="scroll-cue" data-i18n="hero.scrollCue">
+            ↓ MỘT LỜI MỜI, GỬI TỪ TRÁI TIM
+          </a>
+        </div>
+
+        <div class="hero-collage reveal">
+          <!-- Botanical SVG decoration -->
+          <svg class="hero-botanical" viewBox="0 0 180 220" fill="none" aria-hidden="true">
+            <path d="M90 210 C88 150, 95 95, 115 25" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M92 155 C60 140, 35 125, 22 98 C50 105, 76 122, 92 155Z" stroke="currentColor" stroke-width="1.2" fill="rgba(181,99,69,0.08)"/>
+            <path d="M95 120 C128 106, 152 88, 162 60 C134 70, 110 92, 95 120Z" stroke="currentColor" stroke-width="1.2" fill="rgba(198,159,102,0.12)"/>
+            <path d="M102 82 C75 68, 56 48, 48 24 C74 34, 92 56, 102 82Z" stroke="currentColor" stroke-width="1.2" fill="rgba(35,51,41,0.06)"/>
+            <circle cx="115" cy="22" r="5" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+
+          <!-- Back Polaroid -->
+          <figure class="polaroid polaroid-back">
+            <div class="polaroid-media art-sunset" role="img" aria-label="Ảnh hoàng hôn bên nhau">
+              <svg viewBox="0 0 240 280" class="art-svg">
+                <defs>
+                  <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#e9c8b4"/>
+                    <stop offset="55%" stop-color="#d89275"/>
+                    <stop offset="100%" stop-color="#8b4d3b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="240" height="280" fill="url(#sky1)"/>
+                <circle cx="120" cy="145" r="42" fill="#faf0dc" opacity="0.85"/>
+                <path d="M0 215 Q65 190 120 208 T240 202 L240 280 L0 280 Z" fill="#2b3a30" opacity="0.85"/>
+                <path d="M98 205 C100 175, 112 172, 114 205 M124 205 C126 178, 138 176, 140 205" stroke="#faf6f0" stroke-width="2" fill="none" opacity="0.8"/>
+              </svg>
+            </div>
+            <figcaption>golden hour with you</figcaption>
+          </figure>
+
+          <!-- Front Polaroid -->
+          <figure class="polaroid polaroid-front">
+            <div class="polaroid-media art-couple" role="img" aria-label="Ảnh Minh Quân và Tấn Nam">
+              <svg viewBox="0 0 260 310" class="art-svg">
+                <defs>
+                  <linearGradient id="bgCouple" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#efe3d6"/>
+                    <stop offset="100%" stop-color="#d6bfa9"/>
+                  </linearGradient>
+                </defs>
+                <rect width="260" height="310" fill="url(#bgCouple)"/>
+                <path d="M40 310 C45 215, 215 215, 220 310" fill="#233329" opacity="0.12"/>
+                <!-- Minimalist editorial arch -->
+                <path d="M55 270 L55 120 A75 75 0 0 1 205 120 L205 270" fill="none" stroke="#b56345" stroke-width="1.5" opacity="0.5"/>
+                <!-- Couple line-art silhouette -->
+                <circle cx="110" cy="128" r="18" fill="#233329" opacity="0.85"/>
+                <circle cx="148" cy="136" r="16" fill="#b56345" opacity="0.9"/>
+                <path d="M84 265 C86 195, 98 165, 110 165 C124 165, 132 195, 134 265 Z" fill="#233329" opacity="0.85"/>
+                <path d="M124 265 C128 200, 136 168, 148 168 C164 168, 174 205, 182 265 Z" fill="#faf6f0" stroke="#b56345" stroke-width="1.5"/>
+                <path d="M122 196 Q135 206 144 198" stroke="#c69f66" stroke-width="2" fill="none"/>
+              </svg>
+            </div>
+            <figcaption>always &amp; forever.</figcaption>
+          </figure>
+
+          <!-- Save the Date Mini Card -->
+          <div class="save-date-card">
+            <span class="save-date-label">SAVE the DATE</span>
+            <strong class="save-date-num">15 · 05</strong>
+            <span class="save-date-year">2027</span>
+          </div>
+
+          <!-- Circular Wax Seal -->
+          <div class="seal-badge" aria-hidden="true">
+            <span>QN · FOREVER &amp; ALWAYS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee Band -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <span>MINH QUÂN &amp; TẤN NAM ✦ 15 MAY 2027 ✦ MỘT ĐỜI BÊN NHAU ✦ WITH LOVE, ALWAYS ✦&nbsp;</span>
+          <span>MINH QUÂN &amp; TẤN NAM ✦ 15 MAY 2027 ✦ MỘT ĐỜI BÊN NHAU ✦ WITH LOVE, ALWAYS ✦&nbsp;</span>
+          <span>MINH QUÂN &amp; TẤN NAM ✦ 15 MAY 2027 ✦ MỘT ĐỜI BÊN NHAU ✦ WITH LOVE, ALWAYS ✦&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Invitation Section -->
+    <section id="invitation" class="section invitation-section">
+      <div class="container invitation-grid">
+        <div class="invitation-note reveal">
+          <p class="eyebrow" data-i18n="invitation.eyebrow">A NOTE FOR YOU</p>
+          <h2 class="section-title" data-i18n="invitation.title">
+            Một lời mời, <em>gói trọn yêu thương.</em>
+          </h2>
+          <p class="body-text" data-i18n="invitation.p1">
+            Sau những năm tháng đi qua biết bao mùa nắng mưa, chúng mình đã sẵn sàng bước vào chương mới mang tên “gia đình”.
+          </p>
+          <p class="body-text" data-i18n="invitation.p2">
+            Thật hạnh phúc nếu trong buổi chiều tháng Năm dịu dàng ấy, có sự hiện diện, nụ cười và lời chúc phúc của bạn bên khu vườn nhỏ của chúng mình.
+          </p>
+          <p class="script-signature">With love, Quân &amp; Nam</p>
+        </div>
+
+        <div class="stationery-wrapper reveal">
+          <article class="stationery-card">
+            <div class="stationery-inner">
+              <div class="stationery-monogram">Q &amp; N</div>
+              <div class="parents-grid">
+                <div>
+                  <span class="parent-side" data-i18n="invitation.groomSide">NHÀ TRAI</span>
+                  <p>Ông Trần Quốc Minh</p>
+                  <p>Bà Lê Thanh Hà</p>
+                </div>
+                <div>
+                  <span class="parent-side" data-i18n="invitation.brideSide">NHÀ GÁI</span>
+                  <p>Ông Phạm Hoàng Long</p>
+                  <p>Bà Nguyễn Mai Phương</p>
+                </div>
+              </div>
+
+              <p class="invite-overline" data-i18n="invitation.honor">TRÂN TRỌNG KÍNH MỜI · QUÝ KHÁCH</p>
+              <h3 class="couple-card-name">Minh Quân &amp; Tấn Nam</h3>
+
+              <div class="invite-datetime">
+                <p data-i18n="invitation.dateText">THỨ BẢY · 15.05.2027 · ĐÓN KHÁCH TỪ 17H30</p>
+                <p class="lunar-date" data-i18n="invitation.lunar">(Nhằm ngày 10 tháng 04 năm Đinh Mùi)</p>
+              </div>
+
+              <div class="invite-venue-block">
+                <h4>THẢO ĐIỀN GARDEN VILLA</h4>
+                <p>Số 18 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh</p>
+              </div>
+
+              <!-- Architectural Sketch SVG -->
+              <svg class="venue-sketch" viewBox="0 0 240 90" fill="none" aria-hidden="true">
+                <path d="M20 80 L220 80" stroke="currentColor" stroke-width="1"/>
+                <path d="M45 80 L45 40 L120 18 L195 40 L195 80" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M95 80 L95 48 A25 25 0 0 1 145 48 L145 80" stroke="currentColor" stroke-width="1.2"/>
+                <rect x="60" y="50" width="18" height="20" stroke="currentColor" stroke-width="1"/>
+                <rect x="162" y="50" width="18" height="20" stroke="currentColor" stroke-width="1"/>
+                <circle cx="120" cy="36" r="4" stroke="currentColor" stroke-width="1"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Countdown Section -->
+    <section class="section countdown-section">
+      <div class="container countdown-inner reveal">
+        <p class="eyebrow" data-i18n="countdown.eyebrow">UNTIL WE SAY “I DO”</p>
+        <h2 class="section-title" data-i18n="countdown.title">Đếm ngược đến <em>ngày chung đôi.</em></h2>
+        <div class="countdown-grid" id="countdown" aria-live="polite">
+          <div class="countdown-box">
+            <span class="cd-num" id="cd-days">00</span>
+            <span class="cd-label" data-i18n="countdown.days">NGÀY</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="cd-num" id="cd-hours">00</span>
+            <span class="cd-label" data-i18n="countdown.hours">GIỜ</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="cd-num" id="cd-mins">00</span>
+            <span class="cd-label" data-i18n="countdown.mins">PHÚT</span>
+          </div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box">
+            <span class="cd-num" id="cd-secs">00</span>
+            <span class="cd-label" data-i18n="countdown.secs">GIÂY</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Timeline Section (Dark Forest Olive Full-Bleed) -->
+    <section id="timeline" class="section timeline-section">
+      <div class="container reveal">
+        <div class="timeline-header">
+          <p class="eyebrow eyebrow-light" data-i18n="timeline.eyebrow">THE ORDER OF OUR DAY</p>
+          <h2 class="section-title section-title-light" data-i18n="timeline.title">
+            Ngày hôm ấy <em>có gì?</em>
+          </h2>
+          <span class="timeline-date-pill">15 / 05 / 2027</span>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <span class="tl-time">16h30</span>
+            <div class="tl-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>
+            </div>
+            <div class="tl-text">
+              <h3 data-i18n="timeline.e1Title">Lễ gia tiên ấm cúng</h3>
+              <p data-i18n="timeline.e1Desc">Nghi thức thân mật cùng gia đình hai bên</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tl-time">17h30</span>
+            <div class="tl-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <div class="tl-text">
+              <h3 data-i18n="timeline.e2Title">Đón khách &amp; Chụp ảnh</h3>
+              <p data-i18n="timeline.e2Desc">Thưởng thức welcome drink và lưu lại khoảnh khắc</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tl-time">18h30</span>
+            <div class="tl-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg>
+            </div>
+            <div class="tl-text">
+              <h3 data-i18n="timeline.e3Title">Nghi lễ trao lời thề</h3>
+              <p data-i18n="timeline.e3Desc">Khoảnh khắc thiêng liêng dưới ánh đèn vườn</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tl-time">19h15</span>
+            <div class="tl-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 21h8M12 15v6M7 3h10l-1 6a4 4 0 0 1-8 0L7 3z"/></svg>
+            </div>
+            <div class="tl-text">
+              <h3 data-i18n="timeline.e4Title">Khai tiệc tối ngoài trời</h3>
+              <p data-i18n="timeline.e4Desc">Nâng ly chúc mừng và thưởng thức ẩm thực</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="tl-time">20h30</span>
+            <div class="tl-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <div class="tl-text">
+              <h3 data-i18n="timeline.e5Title">First Dance &amp; Tung hoa</h3>
+              <p data-i18n="timeline.e5Desc">Hòa mình vào âm nhạc acoustic và chia sẻ niềm vui</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Photo Gallery (Bento Grid + Lightbox) -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">LITTLE MOMENTS, A LIFETIME OF LOVE</p>
+          <h2 class="section-title" data-i18n="gallery.title">Những ngày <em>có đôi.</em></h2>
+          <p class="body-text" data-i18n="gallery.subtitle">Có nắng, có gió. Và lúc nào cũng có nhau. (Bấm vào ảnh để xem lớn)</p>
+        </div>
+
+        <div class="bento-gallery reveal">
+          <button type="button" class="gallery-tile tile-tall" data-index="0" data-caption="Chiều nắng ở Đà Lạt — 01">
+            <svg viewBox="0 0 300 420" class="tile-art">
+              <rect width="300" height="420" fill="#e5d7c6"/>
+              <circle cx="150" cy="130" r="65" fill="#c69f66" opacity="0.45"/>
+              <path d="M0 320 Q90 275 160 300 T300 290 L300 420 L0 420Z" fill="#233329" opacity="0.82"/>
+              <text x="24" y="388" fill="#faf6f0" font-family="Georgia, serif" font-style="italic" font-size="16">01 · Đà Lạt</text>
+            </svg>
+          </button>
+
+          <button type="button" class="gallery-tile" data-index="1" data-caption="Tay trong tay qua những con phố nhỏ — 02">
+            <svg viewBox="0 0 300 240" class="tile-art">
+              <rect width="300" height="240" fill="#d9c3b0"/>
+              <path d="M40 240 C70 120, 230 120, 260 240" fill="#b56345" opacity="0.3"/>
+              <circle cx="150" cy="110" r="38" fill="#faf6f0" opacity="0.7"/>
+              <text x="22" y="212" fill="#233329" font-family="Georgia, serif" font-style="italic" font-size="15">02 · Hand in hand</text>
+            </svg>
+          </button>
+
+          <button type="button" class="gallery-tile tile-tall" data-index="2" data-caption="Ánh nhìn dành riêng cho nhau — 03">
+            <svg viewBox="0 0 300 420" class="tile-art">
+              <rect width="300" height="420" fill="#2f4236"/>
+              <circle cx="150" cy="160" r="72" fill="#efe5dc" opacity="0.16"/>
+              <path d="M80 420 C95 240, 205 240, 220 420Z" fill="#b56345" opacity="0.55"/>
+              <text x="24" y="388" fill="#faf6f0" font-family="Georgia, serif" font-style="italic" font-size="16">03 · Quiet mornings</text>
+            </svg>
+          </button>
+
+          <div class="gallery-quote-tile">
+            <p>“You are my favorite place to return to.”</p>
+            <span>QUÂN &amp; NAM</span>
+          </div>
+
+          <button type="button" class="gallery-tile" data-index="3" data-caption="Chiếc nhẫn và lời hẹn ước — 04">
+            <svg viewBox="0 0 300 240" class="tile-art">
+              <rect width="300" height="240" fill="#efe5dc"/>
+              <circle cx="132" cy="118" r="36" fill="none" stroke="#c69f66" stroke-width="5"/>
+              <circle cx="168" cy="118" r="36" fill="none" stroke="#b56345" stroke-width="5"/>
+              <text x="22" y="212" fill="#233329" font-family="Georgia, serif" font-style="italic" font-size="15">04 · The Rings</text>
+            </svg>
+          </button>
+
+          <button type="button" class="gallery-tile" data-index="4" data-caption="Dưới bầu trời tháng Năm — 05">
+            <svg viewBox="0 0 300 240" class="tile-art">
+              <rect width="300" height="240" fill="#c79e85"/>
+              <circle cx="220" cy="65" r="28" fill="#faf6f0" opacity="0.7"/>
+              <path d="M0 175 Q120 140 300 185 L300 240 L0 240Z" fill="#4a2c25" opacity="0.7"/>
+              <text x="22" y="212" fill="#faf6f0" font-family="Georgia, serif" font-style="italic" font-size="15">05 · Golden Sky</text>
+            </svg>
+          </button>
+
+          <button type="button" class="gallery-tile" data-index="5" data-caption="Khu vườn hạnh phúc — 06">
+            <svg viewBox="0 0 300 240" class="tile-art">
+              <rect width="300" height="240" fill="#d5ded4"/>
+              <path d="M40 240 Q150 90 260 240" fill="#233329" opacity="0.18"/>
+              <circle cx="150" cy="115" r="30" fill="#b56345" opacity="0.65"/>
+              <text x="22" y="212" fill="#233329" font-family="Georgia, serif" font-style="italic" font-size="15">06 · In the Garden</text>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Venue & Directions -->
+    <section id="venue" class="section venue-section">
+      <div class="container venue-grid">
+        <div class="venue-visual reveal">
+          <figure class="polaroid polaroid-venue">
+            <div class="polaroid-media">
+              <svg viewBox="0 0 280 280" class="art-svg">
+                <rect width="280" height="280" fill="#e5ece4"/>
+                <path d="M30 230 L250 230" stroke="#233329" stroke-width="1.5"/>
+                <path d="M55 230 L55 110 Q140 55 225 110 L225 230" fill="#faf6f0" stroke="#233329" stroke-width="1.5"/>
+                <path d="M110 230 L110 145 A30 30 0 0 1 170 145 L170 230" fill="#b56345" opacity="0.25" stroke="#b56345" stroke-width="1.5"/>
+                <circle cx="140" cy="95" r="14" fill="#c69f66" opacity="0.5"/>
+              </svg>
+            </div>
+            <figcaption>A little garden, a lot of love.</figcaption>
+          </figure>
+          <div class="postage-stamp">
+            <span>SÀI GÒN</span>
+            <strong>15.05</strong>
+            <span>WITH LOVE</span>
+          </div>
+        </div>
+
+        <div class="venue-info reveal">
+          <p class="eyebrow" data-i18n="venue.eyebrow">MEET US IN THE GARDEN</p>
+          <h2 class="section-title" data-i18n="venue.title">
+            Hẹn gặp tại <em>khu vườn hạnh phúc.</em>
+          </h2>
+          <h3 class="venue-name">Thảo Điền Garden Villa</h3>
+          <p class="body-text" data-i18n="venue.address">
+            Số 18 Xuân Thủy, Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh<br>
+            Đón khách từ 17h30 · Thứ Bảy, 15/05/2027
+          </p>
+
+          <div class="venue-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Xuan+Thuy+Thao+Dien+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="venue.maps">
+              Chỉ đường đến đây →
+            </a>
+            <button type="button" id="save-date" class="btn-outline" data-i18n="venue.saveDate">
+              Lưu ngày vào lịch ↗
+            </button>
+            <button type="button" id="open-map-modal" class="btn-text" data-i18n="venue.entranceMap">
+              Xem sơ đồ lối vào &amp; bãi đỗ xe ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Dress Code -->
+    <section class="section dresscode-section">
+      <div class="container dresscode-inner reveal">
+        <p class="eyebrow">DRESS CODE</p>
+        <h2 class="section-title" data-i18n="dresscode.title">
+          Cùng chung vui, trong <em>sắc màu dịu êm.</em>
+        </h2>
+        <div class="swatches" role="list" aria-label="Bảng màu trang phục gợi ý">
+          <div class="swatch-item" role="listitem">
+            <span class="swatch-dot" style="background:#233329"></span>
+            <span>Forest Olive</span>
+          </div>
+          <div class="swatch-item" role="listitem">
+            <span class="swatch-dot" style="background:#b56345"></span>
+            <span>Terracotta</span>
+          </div>
+          <div class="swatch-item" role="listitem">
+            <span class="swatch-dot" style="background:#c69f66"></span>
+            <span>Champagne</span>
+          </div>
+          <div class="swatch-item" role="listitem">
+            <span class="swatch-dot" style="background:#d4a59a"></span>
+            <span>Dusty Rose</span>
+          </div>
+          <div class="swatch-item" role="listitem">
+            <span class="swatch-dot" style="background:#dfd3c3"></span>
+            <span>Warm Sand</span>
+          </div>
+        </div>
+        <p class="dresscode-note" data-i18n="dresscode.note">
+          Màu trắng tinh và kem sáng xin dành riêng cho cô dâu nhé.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. RSVP Form (Frontend Demo) -->
+    <section id="rsvp" class="section rsvp-section">
+      <div class="container rsvp-grid">
+        <div class="rsvp-intro reveal">
+          <p class="eyebrow" data-i18n="rsvp.eyebrow">WE SAVED YOU A SEAT</p>
+          <h2 class="section-title" data-i18n="rsvp.title">
+            Ngày vui trọn vẹn, <em>bên người thân yêu.</em>
+          </h2>
+          <div class="rsvp-monogram">Q &amp; N</div>
+          <p class="script-signature">Minh Quân &amp; Tấn Nam</p>
+          <p class="body-text" data-i18n="rsvp.note">
+            Sự hiện diện của quý vị là niềm vinh hạnh lớn nhất của gia đình chúng tôi.
+          </p>
+        </div>
+
+        <div class="rsvp-card reveal">
+          <p class="rsvp-card-eyebrow" data-i18n="rsvp.formTitle">XÁC NHẬN THAM DỰ (BẢN DEMO OFFLINE)</p>
+          <form id="rsvp-form" novalidate>
+            <div class="form-group">
+              <label for="guest-name" data-i18n="rsvp.nameLabel">Họ và tên *</label>
+              <input type="text" id="guest-name" name="name" placeholder="Nguyễn Văn A" required>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label" data-i18n="rsvp.sideLabel">Bạn là: *</span>
+              <div class="radio-row">
+                <label class="radio-pill">
+                  <input type="radio" name="side" value="bride" required>
+                  <span data-i18n="rsvp.brideSide">Khách nhà gái</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="side" value="groom" required>
+                  <span data-i18n="rsvp.groomSide">Khách nhà trai</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <span class="form-label" data-i18n="rsvp.attendLabel">Xác nhận tham dự</span>
+              <div class="radio-row">
+                <label class="radio-pill">
+                  <input type="radio" name="attendance" value="yes" checked>
+                  <span data-i18n="rsvp.attendYes">Sẽ tham dự</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="attendance" value="no">
+                  <span data-i18n="rsvp.attendNo">Không thể tham dự</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group" id="guest-count-group">
+              <label for="guest-count" data-i18n="rsvp.countLabel">Số người tham dự</label>
+              <select id="guest-count" name="guests">
+                <option value="1">01 người</option>
+                <option value="2">02 người</option>
+                <option value="3">03 người</option>
+                <option value="4">04 người</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="guest-wish" data-i18n="rsvp.wishLabel">Gửi một chút yêu thương</label>
+              <textarea id="guest-wish" name="wish" rows="3" placeholder="Lời chúc dành cho cô dâu chú rể…"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" data-i18n="rsvp.submit">
+              Gửi xác nhận →
+            </button>
+          </form>
+
+          <div id="rsvp-success" class="rsvp-success" hidden>
+            <h3 data-i18n="rsvp.successTitle">Cảm ơn bạn thật nhiều!</h3>
+            <p id="rsvp-success-summary"></p>
+            <button type="button" id="rsvp-reset" class="btn-outline">Gửi phản hồi khác</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Wedding Gifts QR -->
+    <section id="wedding-gifts" class="section gifts-section">
+      <div class="container">
+        <div class="gifts-header reveal">
+          <p class="eyebrow">WITH LOVE</p>
+          <h2 class="section-title" data-i18n="gifts.title">Hộp mừng cưới.</h2>
+        </div>
+
+        <div class="gifts-grid reveal">
+          <div class="gift-card">
+            <span class="gift-side" data-i18n="gifts.brideSide">NHÀ GÁI</span>
+            <p class="gift-script">Minh Quân</p>
+            <div class="qr-box" aria-label="Mã QR demo nhà gái">
+              <svg viewBox="0 0 120 120" class="qr-svg">
+                <rect width="120" height="120" fill="#ffffff"/>
+                <rect x="10" y="10" width="28" height="28" fill="none" stroke="#233329" stroke-width="5"/>
+                <rect x="19" y="19" width="10" height="10" fill="#233329"/>
+                <rect x="82" y="10" width="28" height="28" fill="none" stroke="#233329" stroke-width="5"/>
+                <rect x="91" y="19" width="10" height="10" fill="#233329"/>
+                <rect x="10" y="82" width="28" height="28" fill="none" stroke="#233329" stroke-width="5"/>
+                <rect x="19" y="91" width="10" height="10" fill="#233329"/>
+                <path d="M50 15h8v8h-8zm16 0h8v16h-8zm-16 24h16v8H50zm24 16h16v8H74zM15 52h16v8H15zm24 8h8v16h-8zm16 8h16v8H55zm24 16h16v8H79zm-24 16h8v10h-8zm24 0h16v10H79z" fill="#233329"/>
+              </svg>
+            </div>
+            <p class="bank-info">Techcombank · 1903 8888 2027<br>PHAM MINH QUAN</p>
+            <button type="button" class="btn-outline qr-save-btn" data-owner="Minh Quân">Lưu QR nhà gái</button>
+          </div>
+
+          <div class="gift-card">
+            <span class="gift-side" data-i18n="gifts.groomSide">NHÀ TRAI</span>
+            <p class="gift-script">Tấn Nam</p>
+            <div class="qr-box" aria-label="Mã QR demo nhà trai">
+              <svg viewBox="0 0 120 120" class="qr-svg">
+                <rect width="120" height="120" fill="#ffffff"/>
+                <rect x="10" y="10" width="28" height="28" fill="none" stroke="#b56345" stroke-width="5"/>
+                <rect x="19" y="19" width="10" height="10" fill="#b56345"/>
+                <rect x="82" y="10" width="28" height="28" fill="none" stroke="#b56345" stroke-width="5"/>
+                <rect x="91" y="19" width="10" height="10" fill="#b56345"/>
+                <rect x="10" y="82" width="28" height="28" fill="none" stroke="#b56345" stroke-width="5"/>
+                <rect x="19" y="91" width="10" height="10" fill="#b56345"/>
+                <path d="M50 15h16v8H50zm0 18h8v14h-8zm16 6h10v16H66zM15 50h22v8H15zm28 12h16v8H43zm22 8h16v12H65zm-15 20h10v18H50zm28 4h20v12H78z" fill="#233329"/>
+              </svg>
+            </div>
+            <p class="bank-info">Vietcombank · 0071 0099 2027<br>TRAN TAN NAM</p>
+            <button type="button" class="btn-outline qr-save-btn" data-owner="Tấn Nam">Lưu QR nhà trai</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Closing Banner -->
+    <section class="closing-banner">
+      <div class="closing-overlay">
+        <p class="eyebrow eyebrow-light">OUR FOREVER STARTS HERE</p>
+        <h2 class="closing-script">Quân &amp; Nam</h2>
+        <p class="closing-date">15.05.2027</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#top" class="footer-monogram">Q &amp; N</a>
+      <p class="footer-note" data-i18n="footer.note">
+        Sự hiện diện của quý vị là niềm vinh hạnh cho gia đình chúng tôi.
+      </p>
+      <button type="button" id="open-credits" class="btn-text" data-i18n="footer.credits">
+        Thông tin bản demo ↗
+      </button>
+    </div>
+  </footer>
+
+  <!-- Floating Music Pill (Web Audio Ambient Chimes - Works 100% Offline) -->
+  <button type="button" id="music-toggle" class="music-pill" aria-pressed="false" aria-label="Bật nhạc nền">
+    <span class="music-disc" aria-hidden="true">♪</span>
+    <span class="music-meta">
+      <strong>Garden Chimes</strong>
+      <small id="music-status">Chạm để nghe nhạc</small>
+    </span>
+  </button>
+
+  <!-- Gallery Lightbox -->
+  <div id="lightbox" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh lớn">
+    <button type="button" class="modal-close" id="lb-close" aria-label="Đóng">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Ảnh trước">←</button>
+    <div class="lb-stage">
+      <div id="lb-content" class="lb-content"></div>
+      <div class="lb-footer">
+        <span id="lb-caption"></span>
+        <span id="lb-counter"></span>
+      </div>
+    </div>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Ảnh tiếp theo">→</button>
+  </div>
+
+  <!-- Venue Map Modal -->
+  <div id="map-dialog" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-label="Sơ đồ lối vào">
+    <div class="dialog-card">
+      <button type="button" class="modal-close dialog-close" data-close-modal="map-dialog" aria-label="Đóng">×</button>
+      <h3>Sơ đồ lối vào Thảo Điền Garden Villa</h3>
+      <p class="body-text">Bãi đỗ xe ô tô và xe máy nằm ngay cổng phụ đường Số 12, cách sảnh đón khách 30m.</p>
+      <svg viewBox="0 0 420 220" class="venue-map-svg" aria-label="Bản đồ minh họa">
+        <rect width="420" height="220" rx="12" fill="#faf6f0"/>
+        <path d="M20 60 H400" stroke="#dfd3c3" stroke-width="22"/>
+        <path d="M310 20 V200" stroke="#dfd3c3" stroke-width="18"/>
+        <text x="140" y="65" fill="#233329" font-size="12" font-weight="600">ĐƯỜNG XUÂN THỦY</text>
+        <text x="275" y="190" fill="#233329" font-size="11">Đ. SỐ 12</text>
+        <rect x="115" y="100" width="145" height="82" rx="10" fill="#233329"/>
+        <text x="187" y="138" text-anchor="middle" fill="#faf6f0" font-size="13" font-weight="600">GARDEN VILLA</text>
+        <text x="187" y="156" text-anchor="middle" fill="#c69f66" font-size="11">Sảnh tiệc ngoài trời</text>
+        <rect x="332" y="102" width="68" height="44" rx="6" fill="#b56345"/>
+        <text x="366" y="128" text-anchor="middle" fill="#faf6f0" font-size="11" font-weight="600">PARKING</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Credits Modal -->
+  <div id="credits-dialog" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-label="Thông tin bản demo">
+    <div class="dialog-card">
+      <button type="button" class="modal-close dialog-close" data-close-modal="credits-dialog" aria-label="Đóng">×</button>
+      <h3>Bản Demo Giao Diện Thiệp Cưới</h3>
+      <p class="body-text">
+        • Phong cách: Terracotta &amp; Forest Olive Editorial.<br>
+        • Chạy 100% offline bằng HTML, CSS, JavaScript thuần (không cần backend).<br>
+        • Nhạc nền tạo bằng Web Audio API để nghe thử ngay cả khi không có kết nối mạng.
+      </p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
